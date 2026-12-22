@@ -68,3 +68,8 @@ The vision is to create an intelligent personal assistant that understands users
 **Concept & Idea:** Arvin Poostindooz
 
 This project idea was developed from a personal interest in Artificial Intelligence and solving everyday problems through intelligent software.
+
+
+## Personal Achievement
+
+Developing this idea was also an important milestone in my journey in Artificial Intelligence. Along the way, I had the opportunity to become a member of the **World Inventors Organization (WIPO)**, an achievement that represents an important step in my journey as a young innovator and AI enthusiast.
